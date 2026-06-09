@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asas da Sustentabilidade - Drones e Abelhas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfbf4;
+            color: #2c3e50;
+        }
+        header {
+            background-color: #ffb300;
+            color: #1b5e20;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 6px solid #2e7d32;
+        }
+        header h1 { margin: 0; font-size: 2.8em; font-weight: 800; }
+        header p { margin: 12px 0 0 0; font-size: 1.3em; color: #333; font-weight: bold; }
+        
+        .container {
+            max-width: 1150px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+        
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background: #2e7d32;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 35px;
+            gap: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+        }
+        nav a:hover { background: #1b5e20; border-radius: 4px; }
+
+        h2 {
+            color: #1b5e20;
+            border-bottom: 3px solid #ffb300;
+            padding-bottom: 8px;
+            margin-top: 45px;
+        }
+        h3 { color: #2e7d32; }
+
+        .flex-section {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-bottom: 40px;
+            background: #fbfbfb;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        @media(min-width: 768px) {
+            .flex-section { flex-direction: row; }
+            .flex-info { flex: 1; padding: 30px; }
+            .flex-img { width: 450px; object-fit: cover; }
+        }
+        .flex-img { width: 100%; max-height: 320px; object-fit: cover; }
+        .flex-info { padding: 20px; }
+
+        .faep-box {
+            background-color: #e8f5e9;
+            border: 2px solid #2e7d32;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        .mascote-dica {
+            background-color: #e8f5e9;
+            border-left: 6px solid #2e7d32;
+            padding: 20px;
+            margin: 25px 0;
+            display: flex;
+            align-items: center;
+            border-radius: 6px;
+            font-style: italic;
+        }
+        .mascote-avatar { font-size: 45px; margin-right: 20px; }
+
+        /* ESTILOS DOS JOGOS INTERATIVOS */
+        .game-box {
+            background: #fff3e0;
+            border: 2px solid #ffb300;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .quiz-option {
+            background: white;
+            border: 2px solid #2e7d32;
+            padding: 12px;
+            margin: 10px auto;
+            max-width: 600px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .quiz-option:hover { background: #e8f5e9; }
+        
+        .btn-acao {
+            background: #1e88e5;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+        }
+        .btn-acao:hover { background: #1565c0; }
+
+        .img-tabuleiro {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #1b5e20;
+            color: white;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Asas da Sustentabilidade</h1>
+        <p>Drones e Abelhas Moldando o Futuro do Agronegócio Paranaense</p>
+    </header>
+
+    <div class="container">
+        
+        <nav>
+            <a href="#conteudo">Leitura Explicativa</a>
+            <a href="#faep">O Papel da FAEP</a>
+            <a href="#tabuleiro">Jogo de Tabuleiro</a>
+            <a href="#quiz">Quiz Interativo</a>
+        </nav>
+
+        <section id="conteudo">
+            <h2>🛸 1. Drones: Os Olhos Tecnológicos do Campo</h2>
+            <p>O agronegócio moderno utiliza a tecnologia aeroespacial para monitorar o campo de forma impecável. Os drones agrícolas realizam o mapeamento térmico e fotográfico de milhares de hectares em poucos minutos, revolucionando a sustentabilidade.</p>
+            
+            <div class="flex-section">
+                <img class="flex-img" src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=600&q=80" alt="Drone voando sobre plantação">
+                <div class="flex-info">
+                    <h3>Economia de Água e Defensivos</h3>
+                    <p>Ao sobrevoar a lavoura, o drone identifica exatamente quais as plantas que estão doentes. Em vez de aplicar produtos químicos na fazenda inteira, o produtor direciona o tratamento apenas onde é necessário. Isto economiza recursos hídricos e reduz drasticamente o uso de agrotóxicos.</p>
+                </div>
+            </div>
+
+            <h2>🐝 2. Polinizadores: As Asas da Natureza</h2>
+            <p>Se os drones são a tecnologia mecânica, as abelhas são a tecnologia biológica mais perfeita que existe. Elas são responsáveis pela polinização de cerca de 70% dos alimentos consumidos no planeta.</p>
+
+            <div class="flex-section">
+                <img class="flex-img" src="https://images.unsplash.com/photo-1473081556163-2a17de81fc97?auto=format&fit=crop&w=600&q=80" alt="Abelha polinizando flor">
+                <div class="flex-info">
+                    <h3>Convivência Harmónica</h3>
+                    <p>Para proteger as abelhas silvestres e os apiários, os produtores usam os mapas dos drones para aplicar os defensivos agrícolas apenas nos horários de repouso dos insetos. Desta forma, as colmeias ficam seguras e o ecossistema ganha mais vida.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faep">
+            <div class="faep-box">
+                <h3>🏛️ Como o Sistema FAEP/SENAR-PR ajuda?</h3>
+                <p>A <strong>FAEP</strong> acredita que o conhecimento protege o ambiente. Ela oferece cursos gratuitos de <strong>Operação de Drones</strong> e de <strong>Apicultura (Manejo de Abelhas)</strong> para garantir que o agronegócio paranaense cresça com inovação, gerando lucro e protegendo a fauna silvestre!</p>
+            </div>
+        </section>
+
+        <section id="tabuleiro">
+            <h2>🎮 Jogo de Tabuleiro Virtual: A Jornada das Asas</h2>
+            <p>Vejam a maquete digital do nosso jogo de tabuleiro educativo que criámos para o projeto do Agrinho!</p>
+            
+            http://googleusercontent.com/image_generation_content/1
+
+            <div class="mascote-dica">
+                <div class="mascote-avatar">🤠</div>
+                <div>
+                    <strong>Agrito diz:</strong> "Banca examinadora, este jogo ensina os alunos a pilotarem drones virtuais para desviarem das áreas onde as abelhas estão a polinizar, acumulando pontos de sustentabilidade!"
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>🧠 Desafio Quizizz: Teste o seu Conhecimento</h2>
+            <p>Clica na opção que achas correta para testar os teus conhecimentos agora mesmo:</p>
+
+            <div class="game-box">
+                <h3 id="pergunta">Qual é a principal vantagem do uso de drones na aplicação de defensivos agrícolas?</h3>
+                <div class="quiz-option" onclick="verificarResposta(false)">A) Espantar os pássaros da lavoura.</div>
+                <div class="quiz-option" onclick="verificarResposta(true)">B) Aplicar o produto com precisão apenas nas plantas doentes, reduzindo o desperdício.</div>
+                <div class="quiz-option" onclick="verificarResposta(false)">C) Substituir o trabalho das abelhas.</div>
+                <div class="quiz-option" onclick="verificarResposta(false)">D) Fazer o trator andar mais rápido.</div>
+                
+                <p id="resultado" style="font-size: 1.2em; font-weight: bold; margin-top: 15px;"></p>
+                
+                <a href="#" target="_blank" class="btn-acao">Criar este Quiz Completo no Quizizz</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Projeto Agrinho &copy; 2026 - Tecnologia e Natureza em Harmonia</p>
+    </footer>
+
+    <script>
+        function verificarResposta(correta) {
+            const resultadoTxt = document.getElementById("resultado");
+            if (correta) {
+                resultadoTxt.innerHTML = "🎉 CORRETO! O drone ajuda na agricultura de precisão, protegendo a natureza e as abelhas!";
+                resultadoTxt.style.color = "#1b5e20";
+            } else {
+                resultadoTxt.innerHTML = "❌ Tenta novamente! Lembra-te de como a tecnologia poupa recursos.";
+                resultadoTxt.style.color = "#c62828";
+            }
+        }
+    </script>
+
+</body>
+</html>
